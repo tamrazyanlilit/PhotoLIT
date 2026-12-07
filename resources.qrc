@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/adjust.svg</file>
+        <file>icons/flip.svg</file>
+        <file>icons/grayscale.svg</file>
+        <file>icons/invert.svg</file>
+        <file>icons/pixelate.svg</file>
+        <file>icons/resize.svg</file>
+        <file>icons/rotate.svg</file>
+        <file>icons/sepia.svg</file>
+        <file>icons/snow-border.svg</file>
+        <file>icons/snowman.svg</file>
+        <file>icons/camera.svg</file>
+        <file>icons/light.svg</file>
+    </qresource>
+</RCC>

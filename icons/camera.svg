@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="lensBarrel" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#3a3d42" />
+      <stop offset="35%" stop-color="#1e2024" />
+      <stop offset="75%" stop-color="#111215" />
+      <stop offset="100%" stop-color="#27292e" />
+    </linearGradient>
+    <linearGradient id="bodySurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#32353b" />
+      <stop offset="45%" stop-color="#1b1c20" />
+      <stop offset="100%" stop-color="#0c0d0f" />
+    </linearGradient>
+    <pattern id="gripKnurl" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0d0e10" stroke-width="3" />
+      <line x1="3" y1="0" x2="3" y2="6" stroke="#363940" stroke-width="2" />
+    </pattern>
+  </defs>
+
+  
+  <g transform="translate(260, 360) rotate(28)">
+    
+    <ellipse cx="-135" cy="0" rx="34" ry="96" fill="#0d0e10" />
+    <ellipse cx="-128" cy="0" rx="34" ry="96" fill="#23262b" />
+    
+    <circle cx="-154" cy="36" r="3" fill="#d92b2b" />
+
+    
+    <rect x="-125" y="-94" width="46" height="188" rx="6" fill="url(#lensBarrel)" />
+    <rect x="-118" y="-92" width="32" height="184" fill="url(#gripKnurl)" opacity="0.85" />
+
+    
+    <rect x="-79" y="-92" width="76" height="184" fill="url(#lensBarrel)" />
+    <rect x="-72" y="-90" width="62" height="180" fill="url(#gripKnurl)" opacity="0.9" />
+
+    
+    <path d="M-3 -90 L75 -84 L75 84 L-3 90 Z" fill="url(#lensBarrel)" />
+
+    
+    <rect x="18" y="-26" width="26" height="16" rx="2" fill="#0f1012" stroke="#454952" stroke-width="1" />
+    <rect x="21" y="-24" width="10" height="12" rx="1" fill="#2d3036" />
+    <text x="15" y="-31" fill="#b0b5bd" font-family="sans-serif" font-size="7" font-weight="bold">AF  MF</text>
+
+    
+    <rect x="22" y="14" width="26" height="16" rx="2" fill="#0f1012" stroke="#454952" stroke-width="1" />
+    <rect x="25" y="16" width="10" height="12" rx="1" fill="#2d3036" />
+    <text x="14" y="9" fill="#b0b5bd" font-family="sans-serif" font-size="6.5" font-weight="bold">STABILIZER</text>
+
+    
+    <rect x="64" y="64" width="6" height="6" fill="#e6e8eb" />
+  </g>
+
+  
+  <g>
+    
+    <path d="M352 295 
+             C365 268, 412 252, 460 262 
+             L518 282 
+             C545 256, 578 248, 600 256 
+             L600 600 
+             L348 600 
+             L348 538 
+             C332 528, 326 502, 344 486 
+             L356 472 Z" fill="url(#bodySurface)" />
+
+    
+    <path d="M362 298 C395 274, 445 268, 488 286 L445 342 C402 332, 372 320, 362 298 Z" fill="#2c2f36" opacity="0.65" />
+
+    
+    <g transform="translate(508, 286) rotate(28)">
+      <rect x="-24" y="-16" width="48" height="32" rx="3" fill="#141518" stroke="#4b5059" stroke-width="1.5" />
+      <rect x="-18" y="-11" width="36" height="22" fill="#2a2d33" />
+      <path d="M-12 -6 L12 -6 M-12 6 L12 6 M0 -8 L0 8" stroke="#8e949e" stroke-width="1.5" />
+    </g>
+
+    
+    <g transform="translate(425, 415) rotate(-12)">
+      
+      <ellipse cx="0" cy="8" rx="42" ry="34" fill="#121316" stroke="#3c4047" stroke-width="2" />
+      
+      <ellipse cx="0" cy="0" rx="40" ry="31" fill="#1e2024" stroke="#555a63" stroke-width="1.5" />
+      <ellipse cx="0" cy="0" rx="28" ry="21" fill="#141518" />
+      
+      <text x="-22" y="-10" fill="#d0d4dc" font-family="sans-serif" font-size="9" font-weight="bold">M</text>
+      <text x="-8" y="-17" fill="#d0d4dc" font-family="sans-serif" font-size="8" font-weight="bold">Av</text>
+      <text x="8" y="-16" fill="#d0d4dc" font-family="sans-serif" font-size="8" font-weight="bold">Tv</text>
+      <text x="21" y="-6" fill="#d0d4dc" font-family="sans-serif" font-size="9" font-weight="bold">P</text>
+      <rect x="3" y="13" width="11" height="9" rx="1.5" fill="#2e8540" />
+      <text x="5" y="20" fill="#ffffff" font-family="sans-serif" font-size="7" font-weight="bold">A+</text>
+    </g>
+
+    
+    <path d="M368 475 L408 494 L402 504 L362 485 Z" fill="#8b919c" stroke="#222428" stroke-width="1" />
+    <path d="M352 496 L382 512 L382 565 L352 548 Z" fill="#18191d" stroke="#34373e" stroke-width="1.5" />
+
+    
+    <circle cx="472" cy="496" r="10" fill="#141518" stroke="#363940" stroke-width="1.5" />
+    <circle cx="496" cy="488" r="9" fill="#141518" stroke="#363940" stroke-width="1.5" />
+    <path d="M395 515 L445 540 L445 600 L395 600 Z" fill="#111214" stroke="#292c32" stroke-width="1.5" />
+  </g>
+</svg>
